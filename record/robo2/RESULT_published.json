@@ -1,0 +1,100 @@
+{
+ "rows": [
+  {
+   "sigma": "0",
+   "rsos2": {
+    "stability_permille": 1000,
+    "success": 400,
+    "steps": 7997,
+    "ops_per_decision": 36,
+    "trace_sha256": "862866f8254e23fb10bc6f96dba6334e6f953a54ff0b978c48c866f6cec68515"
+   },
+   "learned": {
+    "stability_permille": 1000,
+    "success": 400,
+    "steps": 8080,
+    "ops_per_decision": 162,
+    "trace_sha256": "b02d67de30244c564352cc44a72ada1cff0807c0206754ef3db3bbdb76cf3bbc"
+   },
+   "learned_avg": {
+    "stability_permille": 1000,
+    "success": 400,
+    "steps": 8080,
+    "ops_per_decision": 186,
+    "trace_sha256": "b02d67de30244c564352cc44a72ada1cff0807c0206754ef3db3bbdb76cf3bbc"
+   }
+  },
+  {
+   "sigma": "0.5",
+   "rsos2": {
+    "stability_permille": 968,
+    "success": 395,
+    "steps": 8300,
+    "ops_per_decision": 36,
+    "trace_sha256": "6935dc69ffd74e40faea71e653d62d1c29b4bbd111afea96b605f53844b4e93a"
+   },
+   "learned": {
+    "stability_permille": 801,
+    "success": 400,
+    "steps": 8262,
+    "ops_per_decision": 158,
+    "trace_sha256": "8ea86b408e14c19b3e777dd60dc0b587dc0e72eb2f5c2efc871d693f7c8f8af2"
+   },
+   "learned_avg": {
+    "stability_permille": 788,
+    "success": 395,
+    "steps": 8473,
+    "ops_per_decision": 178,
+    "trace_sha256": "0f5caab89ee999458d697f28249f5733515a21d9fe3cd4b11398c9ecbd78c679"
+   }
+  },
+  {
+   "sigma": "1",
+   "rsos2": {
+    "stability_permille": 920,
+    "success": 385,
+    "steps": 8948,
+    "ops_per_decision": 36,
+    "trace_sha256": "061544fcf04984753e18b2d3a102bbb901feb524c44d8eb1322839e10a4e385e"
+   },
+   "learned": {
+    "stability_permille": 731,
+    "success": 400,
+    "steps": 8482,
+    "ops_per_decision": 158,
+    "trace_sha256": "4340b51b3ecc4720c04d9ed1493b93889d52de3bfb6cbeb1cf66d2d7bc5a192c"
+   },
+   "learned_avg": {
+    "stability_permille": 777,
+    "success": 388,
+    "steps": 9197,
+    "ops_per_decision": 166,
+    "trace_sha256": "a1432bb00f83926195b2673b31f8bb70d01e8df5eb40f6811d1abd910ead6a7e"
+   }
+  },
+  {
+   "sigma": "2",
+   "rsos2": {
+    "stability_permille": 758,
+    "success": 371,
+    "steps": 9994,
+    "ops_per_decision": 36,
+    "trace_sha256": "70c2d8fbf8a7b0b59cd590d6a189673504df780c13b4a82dfb840dbe9dcac1a8"
+   },
+   "learned": {
+    "stability_permille": 615,
+    "success": 400,
+    "steps": 9470,
+    "ops_per_decision": 157,
+    "trace_sha256": "66bfd4d65427618be8c4298ac0e0f40b2ebef14e7f1409592d9516ee2437c103"
+   },
+   "learned_avg": {
+    "stability_permille": 770,
+    "success": 367,
+    "steps": 10341,
+    "ops_per_decision": 151,
+    "trace_sha256": "ec0b96a793a70c0f0b805c3045e39427de6942172fd0040db9ba70a2e9ef5892"
+   }
+  }
+ ]
+}

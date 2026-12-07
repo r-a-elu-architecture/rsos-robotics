@@ -1,0 +1,158 @@
+{
+ "law_table": {
+  "0": 3,
+  "0.005": 4,
+  "0.01": 16,
+  "0.02": 64
+ },
+ "rows": [
+  {
+   "noise": "0/0",
+   "law_predicted_reads": 3,
+   "rsos6_A": {
+    "episodes": 100,
+    "success": 100,
+    "median_steps_success": 42,
+    "camera_reads_per_step_permille": 159,
+    "flops_per_step": 41,
+    "joint_path_rad_mean": 2.0342,
+    "jitter_mean": 3.2684,
+    "reads_to_certainty_median": 3,
+    "certain_episodes": 100
+   },
+   "rsos6_B_shared": {
+    "episodes": 100,
+    "success": 100,
+    "median_steps_success": 37,
+    "camera_reads_per_step_permille": 162,
+    "flops_per_step": 41,
+    "joint_path_rad_mean": 2.0524,
+    "jitter_mean": 3.0014,
+    "reads_to_certainty_median": 3,
+    "certain_episodes": 100
+   },
+   "field6_B": {
+    "episodes": 100,
+    "success": 100,
+    "median_steps_success": 40,
+    "camera_reads_per_step_permille": 1000,
+    "flops_per_step": 78,
+    "joint_path_rad_mean": 2.0752,
+    "jitter_mean": 4.385,
+    "reads_to_certainty_median": 3,
+    "certain_episodes": 100
+   }
+  },
+  {
+   "noise": "0.005/0.005",
+   "law_predicted_reads": 4,
+   "rsos6_A": {
+    "episodes": 100,
+    "success": 100,
+    "median_steps_success": 39,
+    "camera_reads_per_step_permille": 234,
+    "flops_per_step": 54,
+    "joint_path_rad_mean": 2.0248,
+    "jitter_mean": 3.1281,
+    "reads_to_certainty_median": 6,
+    "certain_episodes": 100
+   },
+   "rsos6_B_shared": {
+    "episodes": 100,
+    "success": 100,
+    "median_steps_success": 35,
+    "camera_reads_per_step_permille": 250,
+    "flops_per_step": 54,
+    "joint_path_rad_mean": 2.0483,
+    "jitter_mean": 2.7385,
+    "reads_to_certainty_median": 6,
+    "certain_episodes": 100
+   },
+   "field6_B": {
+    "episodes": 100,
+    "success": 100,
+    "median_steps_success": 36,
+    "camera_reads_per_step_permille": 1000,
+    "flops_per_step": 237,
+    "joint_path_rad_mean": 2.1475,
+    "jitter_mean": 30.4141,
+    "reads_to_certainty_median": 6,
+    "certain_episodes": 100
+   }
+  },
+  {
+   "noise": "0.01/0.01",
+   "law_predicted_reads": 16,
+   "rsos6_A": {
+    "episodes": 100,
+    "success": 91,
+    "median_steps_success": 37,
+    "camera_reads_per_step_permille": 389,
+    "flops_per_step": 42,
+    "joint_path_rad_mean": 2.0588,
+    "jitter_mean": 3.4146,
+    "reads_to_certainty_median": 20,
+    "certain_episodes": 92
+   },
+   "rsos6_B_shared": {
+    "episodes": 100,
+    "success": 95,
+    "median_steps_success": 33,
+    "camera_reads_per_step_permille": 518,
+    "flops_per_step": 58,
+    "joint_path_rad_mean": 2.0834,
+    "jitter_mean": 2.9147,
+    "reads_to_certainty_median": 22,
+    "certain_episodes": 96
+   },
+   "field6_B": {
+    "episodes": 100,
+    "success": 96,
+    "median_steps_success": 40,
+    "camera_reads_per_step_permille": 1000,
+    "flops_per_step": 246,
+    "joint_path_rad_mean": 2.2479,
+    "jitter_mean": 41.1282,
+    "reads_to_certainty_median": 21,
+    "certain_episodes": 98
+   }
+  },
+  {
+   "noise": "0.02/0.02",
+   "law_predicted_reads": 64,
+   "rsos6_A": {
+    "episodes": 100,
+    "success": 81,
+    "median_steps_success": 38,
+    "camera_reads_per_step_permille": 645,
+    "flops_per_step": 47,
+    "joint_path_rad_mean": 2.1936,
+    "jitter_mean": 4.5843,
+    "reads_to_certainty_median": 73,
+    "certain_episodes": 30
+   },
+   "rsos6_B_shared": {
+    "episodes": 100,
+    "success": 71,
+    "median_steps_success": 38,
+    "camera_reads_per_step_permille": 662,
+    "flops_per_step": 36,
+    "joint_path_rad_mean": 2.2122,
+    "jitter_mean": 4.7534,
+    "reads_to_certainty_median": 93,
+    "certain_episodes": 34
+   },
+   "field6_B": {
+    "episodes": 100,
+    "success": 74,
+    "median_steps_success": 38,
+    "camera_reads_per_step_permille": 1000,
+    "flops_per_step": 236,
+    "joint_path_rad_mean": 2.5296,
+    "jitter_mean": 91.6752,
+    "reads_to_certainty_median": 73,
+    "certain_episodes": 34
+   }
+  }
+ ]
+}

@@ -1,0 +1,160 @@
+{
+ "rows": [
+  {
+   "noise": "0/0",
+   "rsos5_A": {
+    "episodes": 100,
+    "success": 93,
+    "median_steps_success": 38,
+    "reads_per_step_permille": 872,
+    "flops_per_step": 43,
+    "joint_path_rad_mean": 1.9862,
+    "jitter_mean": 0.0
+   },
+   "rsos5_B_shared": {
+    "episodes": 100,
+    "success": 96,
+    "median_steps_success": 35,
+    "reads_per_step_permille": 857,
+    "flops_per_step": 46,
+    "joint_path_rad_mean": 2.0145,
+    "jitter_mean": 0.0
+   },
+   "field_B": {
+    "episodes": 100,
+    "success": 100,
+    "median_steps_success": 35,
+    "reads_per_step_permille": 1000,
+    "flops_per_step": 383,
+    "joint_path_rad_mean": 2.0786,
+    "jitter_mean": 1.488
+   },
+   "field_filtered_B": {
+    "episodes": 100,
+    "success": 100,
+    "median_steps_success": 35,
+    "reads_per_step_permille": 1000,
+    "flops_per_step": 389,
+    "joint_path_rad_mean": 2.0786,
+    "jitter_mean": 1.488
+   }
+  },
+  {
+   "noise": "0.005/0.005",
+   "rsos5_A": {
+    "episodes": 100,
+    "success": 96,
+    "median_steps_success": 34,
+    "reads_per_step_permille": 849,
+    "flops_per_step": 77,
+    "joint_path_rad_mean": 2.0071,
+    "jitter_mean": 1.3983
+   },
+   "rsos5_B_shared": {
+    "episodes": 100,
+    "success": 97,
+    "median_steps_success": 34,
+    "reads_per_step_permille": 852,
+    "flops_per_step": 76,
+    "joint_path_rad_mean": 2.0401,
+    "jitter_mean": 1.2698
+   },
+   "field_B": {
+    "episodes": 100,
+    "success": 34,
+    "median_steps_success": 110,
+    "reads_per_step_permille": 1000,
+    "flops_per_step": 431,
+    "joint_path_rad_mean": 12.2328,
+    "jitter_mean": 254.3697
+   },
+   "field_filtered_B": {
+    "episodes": 100,
+    "success": 100,
+    "median_steps_success": 36,
+    "reads_per_step_permille": 1000,
+    "flops_per_step": 483,
+    "joint_path_rad_mean": 2.1579,
+    "jitter_mean": 28.2542
+   }
+  },
+  {
+   "noise": "0.01/0.01",
+   "rsos5_A": {
+    "episodes": 100,
+    "success": 95,
+    "median_steps_success": 34,
+    "reads_per_step_permille": 860,
+    "flops_per_step": 74,
+    "joint_path_rad_mean": 2.0366,
+    "jitter_mean": 1.4162
+   },
+   "rsos5_B_shared": {
+    "episodes": 100,
+    "success": 97,
+    "median_steps_success": 34,
+    "reads_per_step_permille": 859,
+    "flops_per_step": 79,
+    "joint_path_rad_mean": 2.0598,
+    "jitter_mean": 1.3838
+   },
+   "field_B": {
+    "episodes": 100,
+    "success": 4,
+    "median_steps_success": 166,
+    "reads_per_step_permille": 1000,
+    "flops_per_step": 467,
+    "joint_path_rad_mean": 23.1534,
+    "jitter_mean": 299.3019
+   },
+   "field_filtered_B": {
+    "episodes": 100,
+    "success": 99,
+    "median_steps_success": 36,
+    "reads_per_step_permille": 1000,
+    "flops_per_step": 478,
+    "joint_path_rad_mean": 2.2553,
+    "jitter_mean": 32.9541
+   }
+  },
+  {
+   "noise": "0.02/0.02",
+   "rsos5_A": {
+    "episodes": 100,
+    "success": 97,
+    "median_steps_success": 38,
+    "reads_per_step_permille": 856,
+    "flops_per_step": 84,
+    "joint_path_rad_mean": 2.121,
+    "jitter_mean": 1.6588
+   },
+   "rsos5_B_shared": {
+    "episodes": 100,
+    "success": 96,
+    "median_steps_success": 35,
+    "reads_per_step_permille": 868,
+    "flops_per_step": 79,
+    "joint_path_rad_mean": 2.1387,
+    "jitter_mean": 1.4593
+   },
+   "field_B": {
+    "episodes": 100,
+    "success": 0,
+    "median_steps_success": null,
+    "reads_per_step_permille": 1000,
+    "flops_per_step": 537,
+    "joint_path_rad_mean": 34.7002,
+    "jitter_mean": 297.9407
+   },
+   "field_filtered_B": {
+    "episodes": 100,
+    "success": 98,
+    "median_steps_success": 40,
+    "reads_per_step_permille": 1000,
+    "flops_per_step": 465,
+    "joint_path_rad_mean": 2.4322,
+    "jitter_mean": 40.486
+   }
+  }
+ ]
+}
